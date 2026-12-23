@@ -46,13 +46,9 @@ make
 
 ## Vim و Neovim
 
-كلاهما يصل الحروف العربية بنفسه فيتعارض مع الطرفية. أضف هذا السطر إلى إعداداتك:
+يعملان دون أي إعداد. كلاهما يرسل الحروف موصولة بطريقته، فتعيدها الطرفية إلى أصلها ثم تصلها كما ينبغي.
 
 </div>
-
-```vim
-set termbidi
-```
 
 ![tmux and Vim in the original st, then with this version](images/before-after-tmux.png)
 
@@ -114,7 +110,7 @@ make
 
 ## Vim and Neovim
 
-Both join Arabic letters by themselves, which clashes with the terminal. Add `set termbidi` to your settings.
+They work without any setting. Both send letters already joined in their own way, so the terminal turns them back into plain letters and joins them itself. Copying gives plain letters too. Turn the Arabic order off with Ctrl+Shift+B to copy exactly what a program sent.
 
 ## How it behaves
 

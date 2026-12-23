@@ -128,6 +128,10 @@ main(void)
 	check(L"لَا", L"\uFEFB", -1, 0);
 	check(L"بلا", L"\uFEFC\uFE91", -1, 0);
 	check(L"ب\u200cب", L"بب", -1, 0);
+	check(L"\uFEAC\uFEEC\uFE91", L"\uFE90\uFEEB\u0630", -1, 0);
+	check(L"\uFEDD\uFEFC\uFEB4\uFEE3", L"\uFEE2\uFEB3\uFEFC\uFEDF", -1, 0);
+	check(L"\uFEFC", L"\uFEFB", -1, 0);
+	check(L"\uFB57\uFB94", L"\uFB93\uFB58", -1, 0);
 
 	srand(7);
 	for (i = 0; i < 300000; i++) {

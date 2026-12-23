@@ -42,7 +42,7 @@ make
 
 ## الخط
 
-يحدد `arabicfont` في `config.h` قائمة خطوط، ويستعمل أول خط مثبت منها: [كوكب مونو](https://github.com/aiaf/kawkab-mono) ثم FreeMono. الصور هنا بخط كوكب مونو. ويضبط حجم الخط العربي وحده ليناسب خطك الأساسي.
+يحدد `arabicfont` في `config.h` قائمة خطوط، ويستعمل أول خط مثبت منها: [كوكب مونو](https://github.com/aiaf/kawkab-mono) ثم FreeMono. الصور هنا بخط كوكب مونو. ويضبط حجم الخط العربي وحده ليناسب خطك الأساسي، ويثخن إذا كان الحجم أصغر من 20 بكسل لأن الخطوط الرفيعة تبهت. يغير `arabicthicken` هذا الحد، والصفر يوقفه.
 
 ## Vim و Neovim
 
@@ -110,7 +110,7 @@ make
 
 ## Font
 
-`arabicfont` in `config.h` is a list, and the first installed font is used: [Kawkab Mono](https://github.com/aiaf/kawkab-mono), then FreeMono. The pictures use Kawkab Mono. The Arabic font is resized to fit your main font.
+`arabicfont` in `config.h` is a list, and the first installed font is used: [Kawkab Mono](https://github.com/aiaf/kawkab-mono), then FreeMono. The pictures use Kawkab Mono. The Arabic font is resized to fit your main font, and thickened below 20 pixels, where thin strokes fade. `arabicthicken` changes that size, and 0 turns it off.
 
 ## Vim and Neovim
 

@@ -28,7 +28,7 @@
 
 ```sh
 sudo pacman -S --needed base-devel git libxft fribidi gnu-free-fonts
-git clone https://github.com/saeeedhany/st-arabic
+git clone https://github.com/bilarabiya/st-arabic
 cd st-arabic
 make
 ./st
@@ -68,7 +68,7 @@ make
 4. البرنامج الذي يرسم الجملة على أجزاء متفرقة قد تظهر فيه بترتيب خاطئ.
 5. يحفظ كل حرف ثلاث علامات تشكيل على الأكثر.
 
-إن رأيت نصا يظهر خطأ فافتح [بلاغا](https://github.com/saeeedhany/st-arabic/issues) وضع فيه النص نفسه وصورة له.
+إن رأيت نصا يظهر خطأ فافتح [بلاغا](https://github.com/bilarabiya/st-arabic/issues) وضع فيه النص نفسه وصورة له.
 
 </div>
 
@@ -96,7 +96,7 @@ It needs what st needs, and FriBidi. The commands above are for Arch. On Debian 
 
 ```sh
 sudo apt install build-essential git pkg-config libx11-dev libxft-dev libfribidi-dev fonts-freefont-otf
-git clone https://github.com/saeeedhany/st-arabic
+git clone https://github.com/bilarabiya/st-arabic
 cd st-arabic
 make
 ./st
@@ -126,11 +126,11 @@ They work without any setting. Both send letters already joined in their own way
 4. A program that paints a sentence in separate places can still show it in the wrong order.
 5. Each letter keeps up to three diacritics.
 
-If some text looks wrong, open an [issue](https://github.com/saeeedhany/st-arabic/issues) with the text itself and a picture.
+If some text looks wrong, open an [issue](https://github.com/bilarabiya/st-arabic/issues) with the text itself and a picture.
 
 ## Working on it
 
-The line layout is in `bidi.c`, and `make test` checks it. `test/shared.c` lets the [shared Arabic terminal tests](https://github.com/saeeedhany/arabic-terminal-tests) grade it. The `arabic` branch holds the changes on top of the st history.
+The line layout is in `bidi.c`, and `make test` checks it. `test/shared.c` lets the [shared Arabic terminal tests](https://github.com/bilarabiya/arabic-terminal-tests) grade it. The `arabic` branch holds the changes on top of the st history.
 
 ## License
 

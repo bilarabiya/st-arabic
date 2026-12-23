@@ -16,7 +16,17 @@
 
 </div>
 
-<p align="center"><img alt="نص عربي في st الأصلية ثم في هذه النسخة" src="images/before-after-text.png"></p>
+<div align="center" dir="rtl">
+
+**قبل**
+
+<img alt="نص عربي في st الأصلية" src="images/before-text.png">
+
+**بعد**
+
+<img alt="النص نفسه في هذه النسخة" src="images/after-text.png">
+
+</div>
 
 <div dir="rtl">
 
@@ -77,7 +87,17 @@ make
 
 </div>
 
-<p align="center"><img alt="tmux و Vim في st الأصلية ثم في هذه النسخة" src="images/before-after-tmux.png"></p>
+<div align="center" dir="rtl">
+
+**قبل**
+
+<img alt="tmux و Vim في st الأصلية" src="images/before-tmux.png">
+
+**بعد**
+
+<img alt="tmux و Vim في هذه النسخة" src="images/after-tmux.png">
+
+</div>
 
 <div dir="rtl">
 

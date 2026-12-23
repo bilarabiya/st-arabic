@@ -18,13 +18,7 @@
 
 <div align="center" dir="rtl">
 
-**قبل**
-
-<img alt="نص عربي في st الأصلية" src="images/before-text.png">
-
-**بعد**
-
-<img alt="النص نفسه في هذه النسخة" src="images/after-text.png">
+<p align="center"><img alt="رسالة عربية مشكلة وجدول، متصلة ومرتبة في الطرفية" src="images/demo.gif"></p>
 
 </div>
 

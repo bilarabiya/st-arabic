@@ -2,3 +2,4 @@ config.h
 *.o
 st
 test/layout
+test/shared

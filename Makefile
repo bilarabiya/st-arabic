@@ -27,11 +27,14 @@ st: $(OBJ)
 test: test/layout
 	./test/layout
 
+test/shared: test/shared.c bidi.c bidi.h st.h
+	$(CC) -g -fsanitize=address,undefined $(STCFLAGS) -o $@ test/shared.c bidi.c $(STLDFLAGS)
+
 test/layout: test/layout.c bidi.c bidi.h st.h
 	$(CC) -g -fsanitize=address,undefined $(STCFLAGS) -o $@ test/layout.c bidi.c $(STLDFLAGS)
 
 clean:
-	rm -f st test/layout $(OBJ) st-$(VERSION).tar.gz
+	rm -f st test/layout test/shared $(OBJ) st-$(VERSION).tar.gz
 
 dist: clean
 	mkdir -p st-$(VERSION)

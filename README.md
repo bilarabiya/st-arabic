@@ -130,7 +130,7 @@ If some text looks wrong, open an [issue](https://github.com/saeeedhany/st-arabi
 
 ## Working on it
 
-The line layout is in `bidi.c`, and `make test` checks it. The `arabic` branch holds the changes on top of the st history.
+The line layout is in `bidi.c`, and `make test` checks it. `test/shared.c` lets the [shared Arabic terminal tests](https://github.com/saeeedhany/arabic-terminal-tests) grade it. The `arabic` branch holds the changes on top of the st history.
 
 ## License
 

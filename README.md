@@ -64,7 +64,7 @@ make
 
 1. الأعمدة التي تفصلها مسافة أو مسافتان تقرأ كأنها جملة واحدة.
 2. اسم مثل `ملف.txt` داخل جملة عربية يظهر هكذا: `txt.ملف`، ويظهر صحيحا إذا كان وحده.
-3. الكلمة المقطوعة عند حافة النافذة لا تتصل بين السطرين.
+3. الكلمة المقطوعة عند حافة النافذة تبقى حروفها موصولة، إلا إذا كان البرنامج يقسم الأسطر بنفسه، كأقسام tmux المتجاورة.
 4. البرنامج الذي يرسم الجملة على أجزاء متفرقة قد تظهر فيه بترتيب خاطئ.
 5. يحفظ كل حرف ثلاث علامات تشكيل على الأكثر.
 
@@ -122,7 +122,7 @@ They work without any setting. Both send letters already joined in their own way
 
 1. Columns separated by only one or two spaces are read as one sentence.
 2. A name like `ملف.txt` inside an Arabic sentence is shown as `txt.ملف`. On its own it is shown correctly.
-3. A word cut at the edge of the window is not joined across the two lines.
+3. A word cut at the edge of the window keeps its joined letters, except where a program splits the lines itself, such as side by side tmux panes.
 4. A program that paints a sentence in separate places can still show it in the wrong order.
 5. Each letter keeps up to three diacritics.
 

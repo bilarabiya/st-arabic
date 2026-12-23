@@ -72,16 +72,17 @@ sound(const Glyph *line, int col)
 }
 
 static void
-check(const wchar_t *text, const wchar_t *want, int asked, int align)
+checkcut(const wchar_t *text, const wchar_t *want, int asked, int align,
+         Rune before, Rune after)
 {
 	Glyph line[COL];
 	wchar_t got[COL + 1];
-	int x, n = 0, end;
+	int x, n = 0, end, len = before || after ? (int)wcslen(text) : COL;
 
-	fill(line, COL, text);
-	bidilayout(&b, line, COL, asked, align);
-	sound(line, COL);
-	for (end = COL; end > 0 && b.vis[end-1].u == ' '; end--)
+	fill(line, len, text);
+	bidilayout(&b, line, len, asked, align, before, after);
+	sound(line, len);
+	for (end = len; end > 0 && b.vis[end-1].u == ' '; end--)
 		;
 	for (x = 0; x < end; x++)
 		if (!(b.vis[x].mode & ATTR_WDUMMY))
@@ -91,6 +92,12 @@ check(const wchar_t *text, const wchar_t *want, int asked, int align)
 		printf("text %ls\nwant %ls\ngot  %ls\n", text, want, got);
 		failed = 1;
 	}
+}
+
+static void
+check(const wchar_t *text, const wchar_t *want, int asked, int align)
+{
+	checkcut(text, want, asked, align, 0, 0);
 }
 
 int
@@ -133,6 +140,14 @@ main(void)
 	check(L"\uFEFC", L"\uFEFB", -1, 0);
 	check(L"\uFB57\uFB94", L"\uFB93\uFB58", -1, 0);
 
+	checkcut(L"بي", L"\uFEF4\uFE91", -1, 1, 0, L'ت');
+	checkcut(L"بي", L"\uFEF4\uFE91", -1, 1, 0, L'ا');
+	checkcut(L"تب", L"\uFE90\uFE98", 1, 1, L'ي', 0);
+	checkcut(L"تب", L"\uFE90\uFE97", 1, 1, L'ر', 0);
+	checkcut(L"بل", L"\uFEE0\uFE91", -1, 0, 0, L'ا');
+	checkcut(L"اب", L"ب\uFE8E", 1, 0, L'ل', 0);
+	checkcut(L"ab", L"ab", 0, 0, L'ل', L'ب');
+
 	srand(7);
 	for (i = 0; i < 300000; i++) {
 		col = 1 + rand() % 100;
@@ -140,7 +155,9 @@ main(void)
 		for (k = rand() % 100; k > 0; k--)
 			wcscat(text, bits[rand() % LEN(bits)]);
 		fill(line, col, text);
-		bidilayout(&b, line, col, rand() % 3 - 1, rand() % 2);
+		bidilayout(&b, line, col, rand() % 3 - 1, rand() % 2,
+		           rand() % 2 ? bits[rand() % 5][0] : 0,
+		           rand() % 2 ? bits[rand() % 5][0] : 0);
 		sound(line, col);
 	}
 	bidifree(&b);

@@ -129,6 +129,11 @@ main(void)
 	check(L"دار.txt", L"راد.txt", -1, 1);
 	check(L"دار.txt   a", L"راد.txt   a", -1, 1);
 	check(L"دار دار.txt", L"txt.راد راد", -1, 0);
+	check(L"  12 دار", L"  12 راد", -1, 1);
+	check(L"12 دار", L"راد 12", -1, 0);
+	check(L"│  3 دار│ 4 دور", L"│  3 راد│ 4 رود", -1, 1);
+	check(L"/دار", L"/راد", -1, 1);
+	check(L"- دار", L"راد -", -1, 0);
 	check(L"abc", L"abc", 1, 0);
 	check(L"abc.", L".abc", 1, 0);
 	check(L"لا", L"\uFEFB", -1, 0);

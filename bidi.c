@@ -128,6 +128,20 @@ segment(const Glyph *line, int col, int *from, int *to)
 	return 1;
 }
 
+static int
+isname(const Glyph *line, int from, int to)
+{
+	int x, latin = 0;
+
+	for (x = from; x < to; x++) {
+		if (blank(&line[x]))
+			return 0;
+		if (BETWEEN(line[x].u | 0x20, 'a', 'z'))
+			latin = 1;
+	}
+	return latin;
+}
+
 static void
 addmarks(Glyph *to, const Glyph *from)
 {
@@ -146,6 +160,8 @@ arrange(Bidi *b, const Glyph *line, int from, int to, int asked, int left)
 	                     asked ? FRIBIDI_PAR_RTL : FRIBIDI_PAR_LTR;
 	int i, j, k, n = 0, x, len = to - from, top = 0, prev = -1;
 
+	if (asked < 0 && isname(line, from, to))
+		par = FRIBIDI_PAR_LTR;
 	for (x = from; x < to; x++) {
 		celllevel[x-from] = 0;
 		order[x-from] = x;

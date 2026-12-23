@@ -119,6 +119,9 @@ main(void)
 	check(L"دار | دور", L"راد | رود", -1, 1);
 	check(L"│دار│a│", L"│راد│a│", -1, 1);
 	check(L"دار   دور", L"راد   رود", -1, 1);
+	check(L"دار.txt", L"راد.txt", -1, 1);
+	check(L"دار.txt   a", L"راد.txt   a", -1, 1);
+	check(L"دار دار.txt", L"txt.راد راد", -1, 0);
 	check(L"abc", L"abc", 1, 0);
 	check(L"abc.", L".abc", 1, 0);
 	check(L"لا", L"\uFEFB", -1, 0);

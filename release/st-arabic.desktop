@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=st-arabic
+Name[ar]=طرفية عربية
+Comment=A terminal that shows Arabic
+Comment[ar]=طرفية تعرض العربية متصلة ومرتبة
+Exec=st-arabic
+Icon=utilities-terminal
+Terminal=false
+Categories=System;TerminalEmulator;
+Keywords=terminal;shell;Arabic;طرفية;
+StartupWMClass=st-256color

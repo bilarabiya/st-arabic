@@ -1,6 +1,6 @@
 #!/bin/sh
 set -e
-version=0.9.3-1
+version=0.9.3-2
 xft=60a25b78945ed6932635b3bb1899a517d31df7456e69867ffba27f89ff3976f5
 kawkab=11c06f57dddefaf0166d74caaa072865ab6ff8d34076e7ec5d2c20edda145666
 export DEBIAN_FRONTEND=noninteractive SOURCE_DATE_EPOCH=1767225600 LC_ALL=C.UTF-8

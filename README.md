@@ -7,11 +7,13 @@
 
 ### طرفية تعرض العربية كما تُكتب
 
+<p align="center" dir="rtl">
 <a href="https://github.com/bilarabiya/st-arabic/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bilarabiya/.github/main/badges/st-arabic/version-dark.svg"><img alt="الإصدار" src="https://raw.githubusercontent.com/bilarabiya/.github/main/badges/st-arabic/version-light.svg"></picture></a>
 <a href="https://github.com/bilarabiya/st-arabic/actions/workflows/test.yml"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bilarabiya/.github/main/badges/st-arabic/tests-dark.svg"><img alt="الاختبارات" src="https://raw.githubusercontent.com/bilarabiya/.github/main/badges/st-arabic/tests-light.svg"></picture></a>
 <a href="https://github.com/bilarabiya/st-arabic/blob/arabic/LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bilarabiya/.github/main/badges/st-arabic/license-dark.svg"><img alt="الرخصة" src="https://raw.githubusercontent.com/bilarabiya/.github/main/badges/st-arabic/license-light.svg"></picture></a>
 <a href="https://aur.archlinux.org/packages/st-arabic-git"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bilarabiya/.github/main/badges/st-arabic/aur-dark.svg"><img alt="AUR" src="https://raw.githubusercontent.com/bilarabiya/.github/main/badges/st-arabic/aur-light.svg"></picture></a>
 <a href="https://bilarabiya.github.io/projects/st-arabic/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bilarabiya/.github/main/badges/st-arabic/page-dark.svg"><img alt="الشرح في الموقع" src="https://raw.githubusercontent.com/bilarabiya/.github/main/badges/st-arabic/page-light.svg"></picture></a>
+</p>
 
 
 </div>
